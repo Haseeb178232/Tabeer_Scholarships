@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabeer-Scholorship-Home</title>
+    <link rel="shortcut icon" href="assets/img/Frame 10247.png" type="image/x-icon">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="assets/css/style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-[Lato]">
+  <section class="bg-[#FFF5FD] bg-cover bg-center min-h-screen relative overflow-hidden">
+     
+   <div class="absolute z-0 md:left-72 right-0 top-[90px] h-70 md:w-[60%] w-full bg-gradient-to-r from-green-400 via-amber-300 to-pink-400 blur-3xl opacity-30"></div>
+
+<!-- Navbar -->
+<header>
+  <div class="container mx-auto flex flex-wrap items-center justify-between md:py-5 p-5">
+    <!-- Logo -->
+    <a class="flex items-center">
+      <img src="assets/img/Frame 10247.png" alt="logo" class="h-12 md:h-16 xl:pl-5">
+    </a>
+
+    <!-- Hamburger -->
+    <input id="menu-toggle" type="checkbox" class="hidden peer">
+    <label for="menu-toggle" class="cursor-pointer lg:hidden block z-50">
+      <div class="space-y-1">
+        <span class="block w-6 h-0.5 bg-black"></span>
+        <span class="block w-6 h-0.5 bg-black"></span>
+        <span class="block w-6 h-0.5 bg-black"></span>
+      </div>
+    </label>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden lg:flex flex-wrap flex-1 justify-center gap-3">
+      <a href="index.html" target="_blank" class="relative group inline-block">
+        Home
+        
+         <div class="bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] w-12 h-1 rounded absolute left-0 mt-1 opacity-100 transition-opacity duration-300"></div>
+      </a>
+      <a href="scholarship.html" class="relative group inline-block">
+        Scholarships
+           <div class="bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] w-22 h-1 rounded absolute left-0 mt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      </a>
+      <div class="relative group inline-block">
+        <button class="flex items-center">
+          Services
+          <svg width="14" height="8" viewBox="0 0 14 8" fill="none"
+               xmlns="http://www.w3.org/2000/svg" class="ml-2 transition-transform duration-300 group-hover:rotate-180">
+            <path d="M12.94 6.787L8.05 1.897a1.5 1.5 0 00-2.1 0L1.06 6.787"
+                  stroke="#515151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+         <div class="bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] w-22 h-1 rounded absolute left-0 mt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+        <div class="absolute hidden group-hover:block bg-white shadow-lg rounded mt-2 w-40 z-50">
+          <a href="#" class="block px-4 py-2 hover:bg-gray-100">Dropdown 1</a>
+          <a href="#" class="block px-4 py-2 hover:bg-gray-100">Dropdown 2</a>
+          <a href="#" class="block px-4 py-2 hover:bg-gray-100">Dropdown 3</a>
+        </div>
+      </div>
+    <a href="counseling_agencies.html" class="relative group inline-block">Career Counseling Agencies
+           <div class="bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] w-50 h-1 rounded absolute left-0 mt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <a href="pricing.html" target="_blank" class="relative group inline-block">Pricing
+       <div class="bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] w-13 h-1 rounded absolute left-0 mt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      </a>
+      <a href="contact_us.html" target="_blank" class="relative group inline-block">Contact Us
+        <div class="bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] w-20 h-1 rounded absolute left-0 mt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      </a>
+    </nav>
+
+    <!-- Desktop Buttons -->
+    <div class="hidden lg:flex flex-wrap justify-end space-x-2 mt-4 lg:mt-0 xl:pr-6">
+         <div class="p-[2px] rounded-lg bg-gradient-to-r from-[#5C8D9C] to-[#DBAE50] inline-block group">
+          <button
+            class="px-4 py-2 w-full rounded-lg bg-white text-gray-700 
+                   group-hover:bg-gradient-to-r group-hover:from-[#5C8D9C] group-hover:to-[#DBAE50] group-hover:text-white transition duration-300">
+            Student Login
+          </button>
+        </div>
+       <div class="p-[2px] rounded-lg bg-gradient-to-r from-[#5C8D9C] to-[#DBAE50] inline-block group">
+          <button
+            class="px-4 py-2 w-full rounded-lg text-white bg-gradient-to-r from-[#5C8D9C] to-[#DBAE50] 
+                   group-hover:bg-white hover:bg-none group-hover:text-gray-700 transition duration-300">
+            Student Sign Up
+          </button>
+        </div>
+    
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="hidden peer-checked:flex flex-col lg:hidden  top-20 left-0 w-full p-5 space-y-3 shadow-md z-40 items-center">
+      <a href="index.html" target="_blank">Home</a>
+      <a href="scholarship.html" target="_blank">Scholarships</a>
+      <div class="relative group">
+        <button class="flex items-center">
+          Services
+          <svg width="14" height="8" viewBox="0 0 14 8" fill="none"
+               xmlns="http://www.w3.org/2000/svg" class="ml-2 transition-transform duration-300 group-hover:rotate-180">
+            <path d="M12.94 6.787L8.05 1.897a1.5 1.5 0 00-2.1 0L1.06 6.787"
+                  stroke="#515151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="absolute hidden group-hover:block bg-white shadow-lg rounded mt-2 w-40">
+          <a href="#" class="block px-4 py-2 hover:bg-gray-100">Dropdown 1</a>
+          <a href="#" class="block px-4 py-2 hover:bg-gray-100">Dropdown 2</a>
+          <a href="#" class="block px-4 py-2 hover:bg-gray-100">Dropdown 3</a>
+        </div>
+      </div>
+      <a href="counseling_agencies.html">Career Counseling</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact_us.html">Contact Us</a>
+      <div class="flex flex-col space-y-2">
+          <div class="p-[2px] rounded-lg bg-gradient-to-r from-[#5C8D9C] to-[#DBAE50] inline-block group">
+          <button
+            class="px-4 py-2 w-full rounded-lg bg-white text-gray-700 
+                   group-hover:bg-gradient-to-r group-hover:from-[#5C8D9C] group-hover:to-[#DBAE50] group-hover:text-white transition duration-300">
+            Student Login
+          </button>
+        </div>
+       <div class="p-[2px] rounded-lg bg-gradient-to-r from-[#5C8D9C] to-[#DBAE50] inline-block group">
+          <button
+            class="px-4 py-2 w-full rounded-lg text-white bg-gradient-to-r from-[#5C8D9C] to-[#DBAE50] 
+                   group-hover:bg-white hover:bg-none group-hover:text-gray-700 transition duration-300">
+            Student Sign Up
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <!-- Hero Text -->
+  <div class="flex flex-col text-center mt-10 space-y-5 px-4">
+    <h1 class="font-bold text-2xl md:text-4xl leading-snug">
+      Students that are going places go to <br class="hidden md:block"> Kingston
+    </h1>
+    <p class="max-w-xl mx-auto text-gray-700">
+      Kingston University is a leading institution known for its world-class education and vibrant student community. Join us to unlock your potential and achieve your academic dreams.
+    </p>
+  </div>
+
+<!-- Floating Images -->
+<div class="relative w-full h-auto lg:h-[500px]">
+  
+  <!-- Decorative Small Images (always absolute) -->
+  <img src="assets/img/education-degree-university-svgrepo-com 1.png" class="absolute top-5 left-5 w-12 md:w-16 lg:w-20">
+  <img src="assets/img/Group 1.png" class="absolute top-0 right-5 w-8 md:w-12 lg:w-14 none">
+<img src="assets/img/Vector 1 (1).png" class="hidden lg:block lg:absolute lg:top-40 lg:right-24 lg:w-12 xl:top-48 xl:right-[30%] xl:w-26">
+<img src="assets/img/Vector 1.png" class="hidden lg:block lg:absolute lg:bottom-5 lg:left-[5%] lg:w-80 xl:bottom-5 xl:left-[6%] xl:w-80">
+
+
+  <!-- Big Three Images (responsive stacking) -->
+  <div class="flex justify-center gap-4 flex-wrap lg:block mt-5">
+    <!-- Frame 14 -->
+    <img src="assets/img/Frame 14.png" 
+         class="w-40 sm:w-48 md:w-60 lg:absolute lg:top-20 lg:right-[40%] mb-5">
+    <!-- Frame 15 -->
+    <img src="assets/img/Frame 15.png" 
+         class="w-40 sm:w-48 md:w-60 lg:absolute lg:top-5 lg:right-28 mb-5" >
+    <!-- Frame 13 -->
+    <img src="assets/img/Frame 13.png" 
+         class="w-40 sm:w-48 md:w-60 lg:absolute lg:bottom-10 lg:left-28 mb-5">
+  </div>
+
+</div>
+</section>
+
+
+<section>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mt-38 gap-x-10 gap-y-25 px-10  bg-[#FBFAFA] mb-15" >
+   
+    <div class="relative p-[3px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+  <div class="bg-[#E8E6FE] rounded-xl p-4">
+    <div class="absolute top-[-30%] left-20">
+      <img src="assets/img/Frame 27.png" alt="">
+    </div>
+    <h3 class="font-bold text-xl mt-8">Scholarships</h3>
+    <p class="text-sm">
+      Discover a wide range of scholarships tailored to your academic goals and financial needs. Whether you’re pursuing undergraduate, postgraduate, or doctoral studies, Tabeeer is here to support your journey.
+    </p>
+  </div>
+</div>
+    <div class="relative p-[3px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+  <div class="bg-[#FEF6E1] rounded-xl p-4">
+    <div class="absolute top-[-30%] left-20">
+      <img src="assets/img/Frame 28.png" alt="">
+    </div>
+    <h3 class="font-bold text-xl mt-8"> Scholarship Mentoring</h3>
+    <p class="text-sm">
+      Discover a wide range of scholarships tailored to your academic goals and financial needs. Whether you’re pursuing undergraduate, postgraduate, or doctoral studies, Tabeeer is here to support your journey.
+    </p>
+  </div>
+</div>
+    <div class="relative p-[3px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+  <div class="bg-[#FFEAF1] rounded-xl p-4">
+    <div class="absolute top-[-30%] left-20">
+      <img src="assets/img/Frame 29.png" alt="">
+    </div>
+    <h3 class="font-bold text-xl mt-8">Career Counseling</h3>
+    <p class="text-sm">
+      Discover a wide range of scholarships tailored to your academic goals and financial needs. Whether you’re pursuing undergraduate, postgraduate, or doctoral studies, Tabeeer is here to support your journey.
+    </p>
+  </div>
+</div>
+    <div class="relative p-[3px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+  <div class="bg-[#E5FFE8] rounded-xl p-4">
+    <div class="absolute top-[-30%] left-20">
+      <img src="assets/img/Frame 30.png" alt="">
+    </div>
+    <h3 class="font-bold text-xl mt-8">Test Prepration</h3>
+    <p class="text-sm">
+      Discover a wide range of scholarships tailored to your academic goals and financial needs. Whether you’re pursuing undergraduate, postgraduate, or doctoral studies, Tabeeer is here to support your journey.
+    </p>
+  </div>
+</div>
+</div>
+
+<div class="text-center max-w-4xl mx-auto px-4 mt-20">
+  <h2 class="font-bold text-3xl mb-4">International Scholarships</h2>
+  <p class="text-gray-700">
+    Our international scholarships offer students from around the world the opportunity to study abroad. These scholarships cover various expenses, including tuition, accommodation, and travel, helping students achieve their academic dreams without financial barriers.
+  </p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mx-auto max-w-[96%] px-4 justify-center mt-10">
+  <div class="relative p-[2px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+    <div class="bg-[#F4F5F8] rounded-xl shadow-lg overflow-hidden flex flex-col h-full">
+      <div class="w-full h-40 overflow-hidden">
+        <img src="assets/img/UK 1 1.png" alt="UK Scholarship" class="w-full h-full object-cover">
+      </div>
+      <div class="p-4 flex flex-col flex-1">
+        <h2 class="font-semibold text-lg mb-2 text-gray-900">UK Scholarships for International Students</h2>
+        <p class="text-gray-600 mb-3 flex-1 text-sm">
+          Explore fully-funded scholarships for international students in the UK. These scholarships are designed to support talented students in pursuing their education at top UK universities.
+        </p>
+        <a href="#" class="mt-auto inline-block text-blue-500 font-semibold hover:opacity-90 transition text-sm">
+          Learn More
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="relative p-[2px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+    <div class="bg-[#F4F5F8] rounded-xl shadow-lg overflow-hidden flex flex-col h-full">
+      <div class="w-full h-40 overflow-hidden">
+        <img src="assets/img/1 europe 1.png" alt="UK Scholarship" class="w-full h-full object-cover">
+      </div>
+      <div class="p-4 flex flex-col flex-1">
+        <h2 class="font-semibold text-lg mb-2 text-gray-900">European Scholarships</h2>
+        <p class="text-gray-600 mb-3 flex-1 text-sm">
+          Explore fully-funded scholarships for international students in the UK. These scholarships are designed to support talented students in pursuing their education at top UK universities.
+        </p>
+        <a href="#" class="mt-auto inline-block text-blue-500 font-semibold hover:opacity-90 transition text-sm">
+          Learn More
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="relative p-[2px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+    <div class="bg-[#F4F5F8] rounded-xl shadow-lg overflow-hidden flex flex-col h-full">
+      <div class="w-full h-40 overflow-hidden">
+        <img src="assets/img/Full-Scholarship-in-USA-1 1.png" alt="UK Scholarship" class="w-full h-full object-cover">
+      </div>
+      <div class="p-4 flex flex-col flex-1">
+        <h2 class="font-semibold text-lg mb-2 text-gray-900">US-based Scholarships</h2>
+        <p class="text-gray-600 mb-3 flex-1 text-sm">
+          Explore fully-funded scholarships for international students in the UK. These scholarships are designed to support talented students in pursuing their education at top UK universities.
+        </p>
+        <a href="#" class="mt-auto inline-block text-blue-500 font-semibold hover:opacity-90 transition text-sm">
+          Learn More
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="max-w-[97%] mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch mt-20">
+
+  <!-- Left Column (Images Grid with gradient borders) -->
+  <div class="grid grid-cols-2 grid-rows-2 gap-4 h-full">
+    
+    <!-- Image 1 -->
+    <div class="p-[3px] rounded-tr-[80px] rounded-bl-[80px] bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] h-full hover:scale-105 transform transition-transform duration-300">
+      <div class="bg-white rounded-tr-[80px] rounded-bl-[80px] overflow-hidden h-full">
+        <img src="assets/img/image 92 (1).png" alt="Visa & Passport" class="w-full h-full object-cover">
+      </div>
+    </div>
+
+    <!-- Image 2 -->
+    <div class="p-[3px] rounded-tr-[80px] rounded-bl-[80px] bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] h-full hover:scale-105 transform transition-transform duration-300">
+      <div class="bg-white rounded-tr-[80px] rounded-bl-[80px] overflow-hidden h-full">
+        <img src="assets/img/image 94 (1).png" alt="Travel Documents" class="w-full h-full object-cover">
+      </div>
+    </div>
+
+    <!-- Image 3 -->
+    <div class="col-span-2 p-[3px] rounded-tr-[80px] rounded-bl-[80px] bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] h-full hover:scale-105 transform transition-transform duration-300">
+      <div class="bg-white rounded-tr-[80px] rounded-bl-[80px] overflow-hidden h-full">
+        <img src="assets/img/image 95.png" alt="Students" class="w-full h-full object-cover">
+      </div>
+    </div>
+    
+  </div>
+
+  <!-- Right Column (Text Content with Gradient Border) -->
+  <div class="p-[3px] rounded-2xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] h-full hover:scale-105 transform transition-transform duration-300">
+    <div class="bg-white rounded-2xl p-6 h-full flex flex-col justify-center">
+      <h2 class="font-bold text-2xl mb-3 text-gray-900">
+        Explore Programs Offered by Leading Universities.
+      </h2>
+      <p class="text-gray-600 mb-4">
+        Discover a wide range of academic programs offered by top universities worldwide. 
+        Whether you're pursuing undergraduate or postgraduate studies, explore options that 
+        align with your goals, interests, and regional preferences. Get inspired to take the 
+        next step in your academic journey with trusted global institutions.
+      </p>
+      <a href="#" class="text-blue-600 font-semibold hover:underline">Learn More</a>
+    </div>
+  </div>
+
+</div>
+
+<div class="text-center max-w-4xl mx-auto px-4 mt-15">
+  <h2 class="font-bold text-3xl mb-4">Scholarship Opportunities Abroad </h2>
+  <p class="text-gray-700">
+    Are you an undergrad looking for International Exchange experience or a mid career professional,trying for a Fully-Funded masters/PHD degree.We have opportunities worth thousands of dollars for you.
+  </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mx-auto max-w-[96%] px-4 justify-center mt-10">
+  <div class="relative p-[3px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+    <div class="bg-[#F4F5F8] rounded-xl shadow-lg overflow-hidden flex flex-col h-full">
+      <div class="w-full h-40 overflow-hidden">
+        <img src="assets/img/image 99.png" alt="UK Scholarship" class="w-full h-full object-cover">
+      </div>
+      <div class="p-4 flex flex-col flex-1">
+        <h2 class="font-semibold text-lg mb-2 text-gray-900">Partial funding opportunities</h2>
+        <p class="text-gray-600 mb-3 flex-1 text-sm">
+        Short of funds and seeking support to pursue education at your dream institution?Apply today and materialize your goals
+        </p>
+    
+      </div>
+    </div>
+  </div>
+
+  <div class="relative p-[3px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+    <div class="bg-[#F4F5F8] rounded-xl shadow-lg overflow-hidden flex flex-col h-full">
+      <div class="w-full h-40 overflow-hidden">
+        <img src="assets/img/image 100.png" alt="UK Scholarship" class="w-full h-full object-cover">
+      </div>
+      <div class="p-4 flex flex-col flex-1">
+        <h2 class="font-semibold text-lg mb-2 text-gray-900">International conferences</h2>
+        <p class="text-gray-600 mb-3 flex-1 text-sm">
+          Gain global insights and connections at prestigious international conferences.Register now to expand your horizans!
+        </p>
+    
+      </div>
+    </div>
+  </div>
+
+  <div class="relative p-[3px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+    <div class="bg-[#F4F5F8] rounded-xl shadow-lg overflow-hidden flex flex-col h-full">
+      <div class="w-full h-40 overflow-hidden">
+        <img src="assets/img/image-Photoroom 4.png  " alt="UK Scholarship" class="w-full h-full object-cover">
+      </div>
+      <div class="p-4 flex flex-col flex-1">
+        <h2 class="font-semibold text-lg mb-2 text-gray-900">Summer schools</h2>
+        <p class="text-gray-600 mb-3 flex-1 text-sm">
+          Enrich your knowledge and network at prestigious summer schools.Apply now for amazing learning experiences across the globe.
+        </p>
+    
+      </div>
+    </div>
+  </div>
+  <div class="relative p-[3px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+    <div class="bg-[#F4F5F8] rounded-xl shadow-lg overflow-hidden flex flex-col h-full">
+      <div class="w-full h-40 overflow-hidden">
+        <img src="assets/img/image 99.png" alt="UK Scholarship" class="w-full h-full object-cover">
+      </div>
+      <div class="p-4 flex flex-col flex-1">
+        <h2 class="font-semibold text-lg mb-2 text-gray-900">Partial funding opportunities</h2>
+        <p class="text-gray-600 mb-3 flex-1 text-sm">
+        Short of funds and seeking support to pursue education at your dream institution?Apply today and materialize your goals
+        </p>
+    
+      </div>
+    </div>
+  </div>
+
+  <div class="relative p-[3px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+    <div class="bg-[#F4F5F8] rounded-xl shadow-lg overflow-hidden flex flex-col h-full">
+      <div class="w-full h-40 overflow-hidden">
+        <img src="assets/img/image 100.png" alt="UK Scholarship" class="w-full h-full object-cover">
+      </div>
+      <div class="p-4 flex flex-col flex-1">
+        <h2 class="font-semibold text-lg mb-2 text-gray-900">International conferences</h2>
+        <p class="text-gray-600 mb-3 flex-1 text-sm">
+          Gain global insights and connections at prestigious international conferences.Register now to expand your horizans!
+        </p>
+    
+      </div>
+    </div>
+  </div>
+
+  <div class="relative p-[3px] rounded-xl bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] hover:scale-105 transform transition-transform duration-300">
+    <div class="bg-[#F4F5F8] rounded-xl shadow-lg overflow-hidden flex flex-col h-full">
+      <div class="w-full h-40 overflow-hidden">
+        <img src="assets/img/image-Photoroom 4.png  " alt="UK Scholarship" class="w-full h-full object-cover">
+      </div>
+      <div class="p-4 flex flex-col flex-1">
+        <h2 class="font-semibold text-lg mb-2 text-gray-900">Summer schools</h2>
+        <p class="text-gray-600 mb-3 flex-1 text-sm">
+          Enrich your knowledge and network at prestigious summer schools.Apply now for amazing learning experiences across the globe.
+        </p>
+    
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="max-w-5xl mx-auto px-6 py-12 text-center mt-15">
+  <!-- Heading -->
+  <h2 class="text-3xl font-bold mb-2">Success Stories</h2>
+  <p class="text-gray-600 mb-10">
+    Gain global insights and connections at prestigious international conferences. 
+    Register now to expand your horizons!
+  </p>
+
+  <!-- Testimonial Wrapper -->
+  <div id="testimonial-slider" class="relative overflow-hidden">
+    <!-- Slides -->
+    <div class="flex transition-transform duration-500" id="testimonial-track">
+
+      <!-- Testimonial 1 -->
+      <div class="min-w-full p-[2px] bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] rounded-[80px] md:rounded-full ">
+        <div class="bg-white rounded-[80px] md:rounded-full  flex flex-col md:flex-row items-center md:items-center justify-between py-10 px-8 h-full">
+          
+          <!-- Left Text -->
+          <div class="md:w-2/3 flex flex-col justify-center text-center md:text-left md:pl-15">
+            <p class="text-gray-700 mb-4">
+              Discover inspiring success stories from high achievers and learn how Tabeer empowers 
+              students in their pursuit of higher education. These testimonials showcase the impactful 
+              personalized support provided by Tabeer.
+            </p>
+            <h4 class="font-bold text-gray-900">Saima Gill</h4>
+            <p class="text-gray-500 text-sm">UI/UX Designer</p>
+          </div>
+
+          <!-- Right Image -->
+          <div class="mt-6 md:mt-0 md:w-1/3 flex justify-center items-center">
+            <div class="p-[3px] rounded-full bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50]">
+              <img src="assets/img/Frame 10074.png" 
+                   alt="Person" 
+                   class="w-40 h-40 rounded-full object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+     <div class="min-w-full p-[2px] bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] rounded-[80px] md:rounded-full">
+        <div class="bg-white rounded-[80px] md:rounded-full flex flex-col md:flex-row items-center md:items-center justify-between py-10 px-8 h-full">
+          
+          <!-- Left Text -->
+          <div class="md:w-2/3 flex flex-col justify-center text-center md:text-left md:pl-15">
+            <p class="text-gray-700 mb-4">
+              Tabeer guided me throughout my journey to study abroad. The counseling sessions and 
+              personalized guidance made my transition smooth and successful.
+            </p>
+            <h4 class="font-bold text-gray-900">Ali Khan</h4>
+            <p class="text-gray-500 text-sm">Computer Science Student</p>
+          </div>
+
+          <!-- Right Image -->
+          <div class="mt-6 md:mt-0 md:w-1/3 flex justify-center items-center">
+            <div class="p-[3px] rounded-full bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50]">
+              <img src="assets/img/Frame 10074.png" 
+                   alt="Person" 
+                   class="w-40 h-40 rounded-full object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Navigation Buttons -->
+  <div class="flex justify-center space-x-4 mt-8">
+     <div class="p-[2px] rounded-full bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] h-full hover:scale-105 transform transition-transform duration-300">
+      <div class="bg-[#F5F1F1] rounded-full overflow-hidden h-full">
+    <button id="prevBtn" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-100">
+      <svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.28748 1.05994L1.39748 5.94994C0.81998 6.52744 0.81998 7.47244 1.39748 8.04994L6.28748 12.9399" stroke="#757575" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+    </button>
+    </div>
+    </div>
+     <div class="p-[2px] rounded-full bg-gradient-to-r from-[#2A3551] via-[#5C8D9C] to-[#DBAE50] h-full hover:scale-105 transform transition-transform duration-300">
+      <div class="bg-gray-100 rounded-full overflow-hidden h-full">
+    <button id="nextBtn" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-[#F5F1F1]">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.71252 14.9401L11.6025 10.0501C12.18 9.47256 12.18 8.52756 11.6025 7.95006L6.71252 3.06006" stroke="#757575" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+    </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="max-w-5xl md:mx-auto text-center mb-10 mt-15">
+  <div class="p-[2px] rounded-[30px] bg-gradient-to-r from-[#5C8D9C] to-[#DBAE50] h-full  ">
+      <div class=" py-12 md:px-10 px-4 overflow-hidden h-full">
+    <div class="flex flex-col text-white">
+           <h2 class="text-3xl font-semibold">Ready for Admission at your Dream study Destination?</h2>
+           <p class="md:w-[60%] md:mx-auto">Explore admission requirements, deadlines and scholarships options at your dream university. Explore Opportunities & Get started today!</p>
+           <div class="flex flex-row-reverse mt-5 gap-3 relative">
+          
+          
+           <button class="text-white bg-[#EA5656] py-3 px-2 rounded-lg hover:bg-red-400">Find Scholorships</button>
+            <select  id="option" class="bg-white rounded-xl py-3 pl-3 sm:pr-10 text-black ">
+            <option value=""disabled selected class="text-gray-100">Select Your Option</option>
+            <option value="">First</option>
+            <option value="">Second</option>
+            <option value="">Third</option>
+            <option value="">Fourth</option>
+           </select>
+           </div>
+    </div>
+</div>
+</section>
+ <!-- Footer -->
+<footer class="bg-gradient-to-r from-gray-200 via-gray-300 to-amber-200 text-black pt-12 pb-8 px-4">
+  <div class="max-w-7xl mx-auto">
+    
+    <!-- Top Section -->
+    <div class="flex flex-col md:flex-row justify-between items-start lg:items-center mb-12">
+      
+      <!-- Logo + Paragraph -->
+      <div class="flex items-start space-x-6 mb-8 lg:mb-0 lg:w-1/3">
+        <img src="assets/img/Frame 10247.png" alt="Logo" class="w-28 h-auto">
+        <p class="max-w-md">
+          Tabeer is a global platform dedicated to connecting students with life-changing 
+          scholarship opportunities. Our mission is to make education accessible to all 
+          by breaking down financial barriers.
+        </p>
+      </div>
+      
+      <!-- Headings Section (Navigation, Contact, etc.) -->
+      <div class="flex flex-wrap justify-center gap-12 text-center lg:w-2/3">
+        <div>
+          <a class="text-lg  mb-2" href="#">Home</a>
+        </div>
+        <div>
+          <a class="text-lg  mb-2" href="#">Scholarships</a>
+        </div>
+        <div>
+          <a class="text-lg  mb-2" href="#">Direct Admissions</a>
+        </div>
+        <div>
+          <a class="text-lg  mb-2" href="#">Support</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="flex flex-col md:flex-row justify-between items-center border-t border/40 pt-6">
+      
+      <!-- Copyright -->
+      <div class="text-sm mb-4 md:mb-0 text-center md:text-left">
+        © 2022 Tabeer Scholarships. All rights reserved.
+      </div>
+      
+      <!-- Privacy + Terms -->
+      <div class="flex space-x-6 mb-4 md:mb-0 text-sm justify-center">
+        <a href="#" class="hover:text-blue-100">Privacy Policy</a>
+        <a href="#" class="hover:text-blue-100">Terms of Use</a>
+      </div>
+      
+      <!-- Social Icons -->
+      <div class="flex space-x-4 justify-center md:justify-end">
+        <a href="#" class="hover:text-blue-300"><i class="fab fa-facebook-f text-lg"></i></a>
+        <a href="#" class="hover:text-blue-300"><i class="fab fa-twitter text-lg"></i></a>
+        <a href="#" class="hover:text-blue-300"><i class="fab fa-instagram text-lg"></i></a>
+        <a href="#" class="hover:text-blue-300"><i class="fab fa-linkedin-in text-lg"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+  
+
+<!-- JS for slider -->
+<script>
+  const track = document.getElementById("testimonial-track");
+  const prevBtn = document.getElementById("prevBtn");
+  const nextBtn = document.getElementById("nextBtn");
+
+  let index = 0;
+  const totalSlides = track.children.length;
+
+  function updateSlide() {
+    track.style.transform = `translateX(-${index * 100}%)`;
+  }
+
+  nextBtn.addEventListener("click", () => {
+    index = (index + 1) % totalSlides;
+    updateSlide();
+  });
+
+  prevBtn.addEventListener("click", () => {
+    index = (index - 1 + totalSlides) % totalSlides;
+    updateSlide();
+  });
+</script>
+<script>
+  const menuToggle = document.getElementById("menu-toggle");
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth >= 1024) {
+      menuToggle.checked = false; // auto-close mobile menu
+    }
+  });
+</script>
+<script>
+    
+  function toggleDropdown() {
+    const menu = document.getElementById("dropdown-menu");
+    const arrow = document.getElementById("dropdown-arrow");
+    menu.classList.toggle("hidden"); 
+    arrow.classList.toggle("rotate-180"); // rotates arrow when open
+  }
+</script>
+</body>
+</html>
